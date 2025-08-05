@@ -1,0 +1,827 @@
+#head{  
+   position: fixed;
+   width: 110%;
+   height: 90px;
+   background-color:  rgb(244, 165, 8);
+   z-index: 1000;
+}
+
+#logo{
+    position:fixed;
+    width: 08%;
+    position: absolute ;
+    left: 10%;
+    padding-top: 1%;
+}
+#banner1{
+    position:absolute;
+    left:45%;
+    width: 45%;
+    height: 63%;
+    padding-top: 12%;
+
+}
+a{
+    color: rgb(139, 7, 7);
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 17px;
+    text-decoration: none;
+
+}
+
+.options{
+    position:fixed;
+    left: 5%;
+    display:grid;
+    grid-template-columns:repeat(8,1fr);
+    position: relative;
+    margin-left: 340px;
+    margin-right: 320px;
+    font-size: 18px;
+    padding: 70px;
+    padding-top: 35px;
+    display:grid;
+    grid-template-columns: repeat(8,1fr);
+    cursor: pointer;
+      
+}
+.h6{
+    color:rgb(244, 165, 8);
+    display: inline;
+    background-color: rgb(139, 7, 7);
+    font-size: 20px;
+    font-family:Arial, Helvetica, sans-serif;
+    position: relative;
+    left: 60px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 10px;
+    padding-right: 10px;  
+    
+}
+
+.fc{
+    display:flex;
+    flex-wrap: wrap;
+    color:rgb(139, 7, 7) ;
+    position: relative;
+    left: 60px;
+    font-size: 50px;
+    width: 80%;
+
+}
+.sip{
+    color: rgb(139, 7, 7);
+    position: relative;
+    left: 60px;
+    font-size: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+#slide2{
+    display: inline-block;
+    width: 37%;
+    padding-top: 22%;
+    position: relative;
+    left: 5%;
+    
+}
+#articles{
+    position: relative;
+    background-color: rgb(244, 165, 8);
+    padding-bottom: 13%;
+  
+}
+
+#aboutimg{
+    position: absolute;
+    left: 5%;
+    width: 33;
+    height: 21;
+    padding-top: 2%;
+
+}
+#about{
+    display:flex;
+    flex-wrap: wrap;
+    position: absolute;
+    left: 50%;
+    color:rgb(139, 7, 7);
+    font-size:45px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding-top: 6%;
+    width: 30%;
+}
+.lineimg{
+    width: 14%;
+    height: 16px;
+    padding-left: 50%;
+    padding-top: 221px;
+}
+.aboutarticle{
+    padding-left: 50%;
+    padding-top: 2%;
+    font-family: Verdana, Geneva, Tahoma, sans-serif; 
+    line-height: 30px; 
+}
+
+#afs{
+    
+    display: grid;
+    grid-template-columns:repeat(3,1fr);
+    padding-left:55%;
+    padding-top: 2%;
+
+}
+#afstexts{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    padding-left: 55%;
+    padding-top: 2%;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color:rgb(238, 161, 7);
+}
+#img{
+    height: 70px;
+    width: 60px;
+}
+#afstexts2{
+    display: grid;
+    grid-template-columns:repeat(3,1fr);
+    padding-left: 55%;
+    padding-top: 1%;
+    font-family:Arial, Helvetica, sans-serif ;
+    color: rgb(139, 7, 7);
+    font-size: 17px;
+}
+#slide3{
+    height: 750px;
+}
+.slide4{
+    position: relative;
+    background-color:rgb(244, 165, 8);
+    height: 600px;
+    
+}
+#coffeebg{
+    position: absolute;
+    padding-top: 80px;
+    padding-left: 720px;
+    height: 350px;
+    width: 660px;
+}
+#coffee{
+    position: absolute;
+    left: 910px;
+    height: 240px;
+    width: 280px;
+    padding-top: 230px;
+}
+body{
+    margin: 0px;
+}
+.si{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 38px;
+    color:  rgb(139, 7, 7);
+    padding-top: 70px;
+    padding-left: 180px;
+    
+}
+.filter{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 57px;
+    color: rgb(139, 7, 7);
+    padding-left: 150px;
+
+}
+#sifilter{
+    padding-left: 81px;
+}
+
+.line2{
+    padding-left: 287px;
+}
+.articleslide4{
+    display: flex;
+    flex-wrap: wrap;
+    width: 35%;
+    padding-left: 5%;
+    font-size:16px;
+    line-height: 30px;
+    font-family:Arial, Helvetica, sans-serif;
+}
+#webest{
+    display: grid;
+    grid-template-columns:repeat(8,1fr);
+    width: 250%;
+    padding-left: 5%;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    color: rgb(139, 7, 7);
+}
+.slide5{
+    height: 696px;
+    
+}
+.product3{
+    position: relative;
+    height: 10%;
+    width: 20%;
+    padding-left: 2%;
+}
+.product2{
+    position: relative;
+    height: 10%;
+    width: 20%;
+    padding-left: 2%;
+}
+.product1{
+    position: relative;
+    padding-top:61px;
+    height: 10%;
+    width: 20%;
+    padding-left: 30%;
+    
+}
+#omenu{
+    position: absolute;
+    color: rgb(139, 7, 7);
+    font-size: 47px;
+    padding-left: 135px;
+    padding-top: 90px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+
+}
+.line3{
+    position: absolute;
+    padding-top: 170px;
+    padding-left: 9%;
+    height: 2%;
+    width: 14%;
+}
+#menuarticle{
+    position: absolute;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 21px;
+    padding-left: 7%;
+    padding-top: 190px;
+}
+.menuimg{
+    position: absolute;
+    padding-top: 239px;
+    padding-left: 7%;
+}
+#beve{
+    position:absolute;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(139, 7, 7);
+    padding-left: 30%;
+    padding-top: 8px;
+    font-size: 20px ;
+}
+#tsnacks{
+    position: absolute;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(139, 7, 7);
+    padding-left: 790px;
+    padding-top: 8px;
+    font-size:20px;
+}
+#fsnacks{
+    position: absolute;
+    color: rgb(139, 7, 7);
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+    padding-left: 1130px;
+    padding-top: 8px;
+
+}
+
+#beveatricle{
+    position: absolute;
+    font-size: 17px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding-left: 30%;
+    padding-top: 42px;
+    line-height: 26px;
+}
+#tsnacksarticle{
+    position: absolute;
+    font-size: 17px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding-left: 790px;
+    padding-top: 42px;
+    line-height: 26px;
+}
+#fsnacksarticle{
+    position: absolute;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+font-size: 17px;
+padding-left: 1130px;
+padding-top: 42px;
+line-height: 26px;
+}
+#swiggy{
+    position: absolute;
+    padding-left: 1300px;
+    padding-top: 136px;
+    height: 39px;
+    width: 125px;
+}
+#zomato{
+    position: absolute;
+     height: 39px;
+    width: 125px;
+    padding-top: 136px;
+    padding-left: 1163px;
+}
+#zsarticle{
+    font-family:'Times New Roman', Times, serif;
+    font-size: 25px;
+    padding-top: 146px;
+    padding-left: 450px;
+}
+.slide6{
+    height: 530px;
+    background-color: rgb(139, 7, 7);    
+}
+
+h2{
+    position: absolute;
+    color: white;
+    font-family:'Times New Roman', Times, serif;
+    padding-top: 55px;
+    padding-left: 70px;
+}
+h3{
+    position: absolute;
+    color: rgb(244, 165, 8);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 43px;
+    padding-left: 70px;
+    padding-top: 64px;
+}
+#line4{
+    position: absolute;
+    padding-left: 70px;
+    padding-top: 220px; 
+}
+#slide6article{
+    position: absolute;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-left: 70px;
+    padding-top: 280px;
+    color: white;
+    font-size: 17px;
+    width: 36%;
+    line-height: 25px;
+}
+#shopon{
+    position: absolute;
+    padding-top: 354px;
+    padding-left: 70px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgb(244, 165, 8);
+    font-size: 22px;
+}
+.amazon{
+    position: absolute;
+    height: 38px;
+    width: 110px;
+    padding-top: 400px;
+    padding-left: 70px;
+}
+.flipkart{
+    position: absolute;
+    height: 38px;
+    width: 110px;
+    padding-top: 400px;
+    padding-left: 185px;
+}
+.decman{
+    position: absolute;
+    height: 500px;
+    width: 410px;
+    padding-left: 760px;
+    padding-top: 40px;
+}
+.decoction{
+    position: relative;
+    padding-left: 1085px;
+    padding-top: 220px;
+    height: 390px;
+    width: 310px;
+    animation:decoction 5s infinite alternate ease;
+    
+}
+@keyframes decoction{
+    0%{
+        top: 0px;
+    }
+    25%{
+        top: 13px;
+    }
+    40%{
+        top: 36px;
+    }
+    50%{
+        top: 0px;
+    }
+    75%{
+        bottom: 14px;
+    }
+    100%{
+        bottom: 0px;
+    }
+}
+
+
+.slide7{
+    height: 800px;
+}
+.foodtruck{
+    position: absolute;
+    height: 460px;
+    width: 670px;
+    padding-top: 105px;
+    padding-left: 75px;
+}
+.namma{
+    position: absolute;
+    color: rgb(139, 7, 7);
+    padding-left: 780px;
+    padding-top: 160px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 45px;
+    width: 29%;
+}
+#line5{
+    position: absolute;
+    padding-left: 780px;
+    padding-top: 288px;
+}
+.slide7article{
+    position: absolute;
+    padding-left: 780px;
+    padding-top: 340px;
+    font-family:sans-serif;
+    font-size: 17px;
+    width: 36%;
+    line-height: 26px;
+}
+.more{
+    position: absolute;
+    color: rgb(139, 7, 7);
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 43px;
+    padding-top: 620px;
+    padding-left: 500px;
+}
+#line6{
+    position: absolute;
+    padding-top: 740px;
+    padding-left: 665px;
+}
+.reviwe{
+    height: 535px;
+    background-color:white;
+}
+#reviwe1{
+    position: absolute;
+    height: 460px;
+    width: 320px;
+    background-color:aliceblue;
+    padding-left: 10px;
+    margin-left: 30px;
+}
+#user1{
+    position: absolute;
+    padding-left: 97px;
+    padding-top: 50px;
+}
+#sram{
+    position: absolute;
+    padding-left: 45px;
+    padding-top: 118px;
+    font-size: 18px;
+    font-family:sans-serif;
+}
+#sramlocation{
+    position: absolute;
+    padding-top: 190px;
+    padding-left: 80px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 14px;
+    color: gray;
+}
+#sramarticle{
+    position: absolute;
+    display: flex;
+    flex-wrap: wrap;
+    padding-top: 230px;
+    color: gray;
+    line-height: 25px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+}
+#stars1{
+    height: 100px;
+    width: 98px;
+    padding-top: 310px;
+    padding-left: 78px;
+}
+#reviwe2{
+    position: absolute;
+    height: 460px;
+    width: 350px;
+    background-color:aliceblue;
+    margin-left: 388px;
+}
+#user2{
+    position: absolute;
+    padding-left: 133px;
+    padding-top: 50px;
+}
+ #Ragavendhertr{
+    position: absolute;
+    font-family: sans-serif;
+    font-size: 18px; 
+    padding-left: 108px;
+    padding-top: 110px;
+}
+#ragavlocation{
+    position: absolute;
+    padding-top: 182px;
+    padding-left: 120px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 14px;
+    color: gray;
+}
+#ragavarticle{
+    position: absolute;
+    display: flex;
+    flex-wrap: wrap;
+    padding-top: 230px;
+    color: gray;
+    line-height: 25px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+    padding-left: 50px;
+
+}
+#stars2{
+    height: 100px;
+    width: 98px;
+    padding-top: 310px;
+    padding-left: 125px;
+}
+#reviwe3{
+    position: absolute;
+    height: 460px;
+    width: 320px;
+    background-color:aliceblue;
+    padding-left: 30px;
+    margin-left: 765px;
+}
+#user3{
+    position: absolute;
+    padding-left: 97px;
+    padding-top: 48px;
+}
+#Vijayragav{
+    position: absolute;
+    font-family: sans-serif;
+    font-size: 18px; 
+    padding-left: 94px;
+    padding-top: 113px;
+    
+}
+#vijayragavlocation{
+    position: absolute;
+    padding-top: 182px;
+    padding-left: 86px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 14px;
+    color: gray;
+
+}
+#vijayragavarticle{
+    position: absolute;
+    display: flex;
+    flex-wrap: wrap;
+    padding-top: 230px;
+    color: gray;
+    line-height: 25px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+    padding-left: 35px;
+
+}
+#stars3{
+    height: 100px;
+    width: 98px;
+    padding-top: 310px;
+    padding-left: 95px;
+}
+#reviwe4{
+    position: absolute;
+    height: 460px;
+    width: 315px;
+    background-color:aliceblue;
+    padding-left: 30px;
+    margin-left: 1140px;
+}
+#user4{
+    position: absolute;
+    padding-left: 97px;
+    padding-top: 48px;
+}
+#srinivas{
+    position: absolute;
+    font-family: sans-serif;
+    font-size: 18px; 
+    padding-left: 50px;
+    padding-top: 110px;
+}
+#srinivaslocation{
+    position: absolute;
+    padding-top: 182px;
+    padding-left: 86px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 14px;
+    color: gray;
+}
+#srinivasarticle{
+    position: absolute;
+    display: flex;
+    flex-wrap: wrap;
+    padding-top: 230px;
+    color: gray;
+    line-height: 25px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+    padding-left: 35px;
+}
+#stars4{
+    height: 100px;
+    width: 98px;
+    padding-top: 310px;
+    padding-left: 95px;
+}
+.slide8{
+    height: 785px;
+    background-color: aliceblue;
+}
+.follow{
+    position: absolute;
+    color: rgb(139, 7, 7);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 40px;
+    padding-left: 480px;
+    padding-top: 70px;
+}
+#update{
+    position: absolute;
+    font-family:Arial, Helvetica, sans-serif;
+    color: rgb(67, 65, 65);
+    padding-left: 360px;
+    padding-top: 150px;
+    font-size: 18px;
+}
+.line7{
+    position: absolute;
+    padding-left: 640px;
+    padding-top: 220px;
+}
+#adds{
+    position: absolute;
+    padding-top: 305px;
+    display: grid;
+    width: 1400px;
+    grid-template-columns:repeat(4,1fr);
+    margin-left: 65px;
+    
+    
+}
+#add1{
+    height: 350px;
+    width: 330px;
+}
+.button{
+    padding-top: 687px;
+    padding-left: 700px;
+}
+#instabutton{
+    height: 42px;
+    width: 150px;
+    font-family:fantasy;
+    background-color: rgb(205, 13, 13);
+    border-radius: 10px;
+    border-color: rgb(205, 13, 13);
+}
+#instabutton:hover{
+    background-color: brown;
+}
+#instabutton:active{
+    background-color: rgb(205, 13, 13);
+
+}
+.slide9{
+    height: 430px;
+    cursor: pointer;
+}
+.logo2{
+    position: absolute;
+    height: 150px;
+    width: 150px;
+    padding-left: 170px;
+    padding-top: 115px;
+}
+.quicklinks{
+    position: absolute;
+    color: rgb(139, 7, 7);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 27px;
+    padding-left: 450px;
+    padding-top: 90px;
+
+}
+#lists{
+    position: absolute;
+    color: rgb(139, 7, 7);
+    padding-left: 450px;
+    padding-top: 150px;
+    line-height: 35px;
+    font-family: sans-serif;
+    font-size: 16px;
+    list-style-type:  disc;
+    cursor: pointer;
+}
+#lists:hover{
+    color: rgb(191, 40, 40);
+}
+#lists:active{
+    color: rgb(139, 7, 7);
+}
+#reach{
+    position: absolute;
+    color: rgb(139, 7, 7);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 27px;
+    padding-left: 690px;
+    padding-top: 90px;
+    cursor: pointer;
+}
+#plimited{
+    position: absolute;
+    color: rgb(84, 81, 81);
+    font-size: 18px;
+    font-family:cursive;
+    padding-top: 150px;
+    padding-left: 690px;
+    cursor: pointer;
+    
+}
+.address{
+    position: absolute;
+    font-size: 16px;
+    padding-left: 690px;
+    padding-top: 185px;
+    font-family:sans-serif;
+    line-height: 35px;
+    color: rgb(114, 109, 109);
+    cursor: pointer;
+}
+#nammaooru{
+    position: absolute;
+    color: rgb(139, 7, 7);
+    font-size: 27px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding-left: 1100px;
+    padding-top: 90px;
+}
+footer{
+    height: 80px;
+}
+.footline{
+    padding-left: 200px;
+    padding-bottom: 8px;
+    color: rgb(139, 7, 7);
+}
+#footerarticle{
+    color: rgb(139, 7, 7);
+    font-family:serif;
+    padding-left: 200px;
+}
+.slide9border{
+    height: 25px;
+    background-color: rgb(139, 7, 7);
+}
+#fbinsta{
+    position: absolute;
+    height: 110px;
+    width: 110px;
+    padding-left: 1100px;
+    padding-top: 100px;
+}
